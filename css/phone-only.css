@@ -1,0 +1,8 @@
+.only{background:var(--sky);min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:20px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.only .phone{max-height:calc(100svh - 40px);width:392px}
+.side{position:fixed;left:var(--gut);bottom:36px;max-width:26ch;display:grid;gap:8px}.side .lnk,.side a{font-weight:600;text-decoration:underline;text-underline-offset:4px;margin-right:14px;padding:4px 0}
+.witness{position:absolute;inset:0;z-index:12}.witness[hidden]{display:none}
+@media(max-width:1000px){.side{position:static;max-width:392px;width:100%;margin-top:18px}.only{align-content:center}}
+/* on a real phone there is no drawn phone around it */
+@media(max-width:500px){.only{padding:0;display:block;background:#fff}.only .phone{width:100%;max-width:none;height:100svh;max-height:none;border-radius:0;padding:0;background:#fff;box-shadow:none}.only .bezel{border-radius:0}.side{background:var(--sky);margin:0;max-width:none;padding:24px 20px 32px}}

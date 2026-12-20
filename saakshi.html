@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saakshi: a witness for frightened payments</title>
+<meta name="description" content="Digital arrest scams work by keeping people alone. Saakshi holds the payment and sends them to the nearest Paytm shop.">
+<meta name="theme-color" content="#001f52">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23001f52'/><circle cx='16' cy='16' r='8' fill='%23ffb703'/></svg>">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anek-devanagari.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/phone.css">
+<link rel="stylesheet" href="css/saakshi.css">
+</head>
+<body class="sak">
+<a class="skip" href="#demo">Skip to the demo</a>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="index.html">Bol &amp; Balance</a>
+  <span class="links"><a href="#why">Why</a><a href="#example">Example</a><a href="#demo">Demo</a><a href="phone.html">Just the phone</a></span>
+  <a class="cta" href="#demo">Try it</a>
+</nav>
+<main id="top">
+
+<!-- 1. The ringing call is the way in -->
+<section class="hero s-hero" data-scene="hero"><div class="stick">
+  <div class="bolw"><span id="word" lang="hi" aria-hidden="true">साक्षी</span><span class="orb" id="orb" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></span></div>
+  <div class="herot"><h1>The scam needs you alone.<br>Saakshi sends you to someone.</h1><p>Saakshi means witness. When a frightened customer is about to send a large sum to a stranger, Paytm holds it and points them to the nearest shop.</p></div>
+  <div class="flood" id="flood"></div>
+</div></section>
+
+<!-- 2. The number -->
+<section class="num" id="why" data-scene="num"><div class="stick">
+  <canvas id="people" role="img" aria-label="219 dots, one for every hundred complaints"></canvas>
+  <div class="nleft">
+    <div class="nbig" id="nbig">₹0</div>
+    <div class="months" id="months" aria-hidden="true"></div>
+    <div class="ncaps"><p>in digital-arrest complaints, from 1 January to 31 August 2026 [1].</p><p>More than 21,900 complaints. Each dot is a hundred of them.</p><p>That’s about ₹2.95 lakh each, and ₹11 lakh every hour, day and night. <b id="tick"></b></p><p>Now look at just one of them.</p></div>
+  </div>
+</div></section>
+
+<!-- 3. The example -->
+<section class="how ex" id="example" data-scene="ex"><div class="stick"><div class="track" id="track">
+  <svg class="thread" viewBox="0 0 6000 400" preserveAspectRatio="none" aria-hidden="true"><path id="thread" d=""/></svg>
+  <article class="hp intro"><h2>One morning in Nashik</h2><p>Kamla is 62 and lives alone. She’s invented, but the caller’s script is the usual one.</p></article>
+  <article class="hp"><div class="ill cring"><small>10:04</small><b>Unknown number</b><p>“A parcel booked in your name had drugs in it.”</p></div><div><h3>It starts with a parcel</h3><p>The caller knows her name and address. He says he’ll connect her to the police, to help.</p></div></article>
+  <article class="hp"><div class="ill cvid"><div class="vface"><i></i></div><span class="vrec">10:20 Video call</span><p>“You are under digital arrest.”</p></div><div><h3>Then a man in uniform</h3><p>Camera on. Door shut. Tell nobody, not even your daughter. There’s no such thing as a digital arrest, but Kamla doesn’t know that.</p></div></article>
+  <article class="hp"><div class="ill cwarn"><div class="cw1">This payee is new. Are you sure?</div><div class="cw2">“Press continue. It’s a formality.”</div></div><div><h3>12:36. The app warns her</h3><p>He wants ₹48,000 moved for “checking”. A warning appears, and he has already told her what to press.</p></div></article>
+  <article class="hp"><div class="ill cgone"><b id="gone">₹48,000</b></div><div><h3>Today, it’s gone in a minute</h3><p>She typed the PIN herself, so nothing looked wrong. He stays on the line and asks for ₹90,000 more.</p></div></article>
+  <article class="hp"><div class="ill chold"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" id="arc" pathLength="1" cx="60" cy="60" r="52"/></svg><b>60:00</b></div><div><h3>With Saakshi, it waits</h3><p>The money is held for an hour. Her phone says it’s safe, and that Sharma Kirana is 120 metres away.</p></div></article>
+  <article class="hp"><div class="ill cbox" id="cbox"></div><div><h3>12:44. Someone asks</h3><p>“Did they tell you to keep it secret?” She hears the question out loud, in a shop she’s known for years. She cuts the call. The ₹48,000 never left.</p></div></article>
+</div></div></section>
+
+<!-- 4. Why nothing else works -->
+<section class="fall" data-scene="fall"><div class="stick">
+  <ol id="falls"><li><b>A warning</b><span>He tells her which button to press.</span></li><li><b>A PIN</b><span>She types it herself.</span></li><li><b>An hour’s wait</b><span>He waits with her, on the line.</span></li></ol>
+  <p class="person" id="person"><b>A person</b><span>He can’t stay in charge once she’s talking to someone else.</span></p>
+</div></section>
+
+<!-- 5. The walk -->
+<section class="walk" data-scene="walk"><div class="stick">
+  <svg id="map" aria-hidden="true"><g id="world"></g></svg>
+  <div class="wcall" id="wcall"><p>“Don’t hang up.”</p><p>“Where are you going?”</p><p>“Sit back down!”</p><p>“Madam? Hello?”</p></div>
+  <div class="wdist"><b id="wd">120 m</b><span>to Sharma Kirana</span></div>
+  <div class="wend" id="wend"><p lang="hi">“क्या उन्होंने किसी को न बताने को कहा है?”</p><span>Did they tell you to keep it secret?</span></div>
+</div></section>
+
+<!-- 6. The live demo -->
+<section class="demo" id="demo">
+  <div class="tryhead"><h2 class="speak">Be Kamla for a minute</h2><p>Tap the phone in the middle. The caller and the shop react to what you do. Or play the whole story and watch.</p></div>
+  <div class="dbar"><button class="pbtn" id="auto">Play the story</button>
+    <div class="seg" role="group" aria-label="Saakshi"><button data-on="1">With Saakshi</button><button data-on="0">Without</button></div>
+    <div class="seg" role="group" aria-label="Language"><button data-l="hi">हिंदी</button><button data-l="mr">मराठी</button><button data-l="en">English</button></div>
+    <button class="lnk" id="mute" aria-pressed="false">Sound on</button><button class="lnk" id="again">Start again</button></div>
+  <div class="dmoney" id="dmoney" aria-live="polite"><i></i><b>₹48,000</b><span></span></div>
+  <div class="three">
+    <div class="dcall" id="dcall"><h3>The caller</h3><div class="vface"><i></i></div><p class="cl" aria-live="polite"></p><p class="cs"></p><div class="cwave" aria-hidden="true"></div></div>
+    <div class="phone dphone"><div class="bezel" id="dphone"></div></div>
+    <div class="dshop" id="dshop"><h3>Sharma Kirana</h3><div class="dsb"></div><p class="sl" aria-live="polite"></p><dl><div><dt>Reason</dt><dd id="sr"></dd></div><div><dt>Amount</dt><dd>Hidden</dd></div><div><dt>Payee</dt><dd>Hidden</dd></div></dl></div>
+  </div>
+</section>
+
+<!-- 7. Limits -->
+<section class="lim"><h2 class="speak">The shopkeeper is a witness, not a guard</h2>
+  <div class="lgrid"><div><h3>They can</h3><ul><li>See that a customer needs a witness</li><li>Let the Soundbox ask its two questions</li><li>Say “cut the call”</li></ul></div>
+  <div class="cant"><h3>They can’t</h3><ul><li>See the amount, the payee or the bank</li><li>Approve, release or cancel anything</li><li>Ask for a PIN. The Soundbox never does either</li></ul></div></div>
+  <div class="faq"><div><h3>If she can’t walk</h3><p>A family member chosen in advance asks the same two questions by phone.</p></div><div><h3>If the payment is genuine</h3><p>She sees a witness, waits out the hour and enters her PIN. People she has paid before, and shops, are never held.</p></div><div><h3>If nobody comes</h3><p>After 24 hours the payment cancels itself and the money stays in her account.</p></div></div>
+</section>
+
+<!-- 8. Why now -->
+<section class="now"><h2 class="speak">The rules are moving this way</h2>
+  <div class="bars2" id="bars2"><p>Transfers above ₹10,000 are</p><div style="--w:45"><b>45%</b><span>of reported fraud cases</span></div><div style="--w:98.5"><b>98.5%</b><span>of the money lost [2]</span></div></div>
+  <div class="ng"><div><h3>RBI has proposed the hour</h3><p>Its April 2026 paper suggests holding transfers of ₹10,000 or more for one hour, with the payer free to cancel. Shop payments and trusted payees are exempt. It’s a proposal, not a rule yet [2].</p></div><div><h3>Saakshi fills it</h3><p>An hour alone with the caller may change nothing. An hour with somewhere to go, and someone there, might.</p></div><div><h3>Paytm has the places</h3><p>1.64 crore subscription merchants [3], many with a speaker already on the counter.</p></div><div><h3>The courts want holds too</h3><p>The Supreme Court has directed RBI to adopt a standard procedure for temporary debit holds in these cases [4].</p></div></div>
+</section>
+
+<!-- 9. What we don't know -->
+<section class="unk"><h2 class="speak">What we still have to prove</h2>
+  <ul class="open"><li>Will a frightened person actually walk to a shop? This comes first, and it decides everything.</li><li>Is an open shop close enough, in villages and at night?</li><li>How often would genuine payments be held, and would people put up with it?</li><li>Can today’s Soundboxes ask questions without new hardware?</li><li>Can fake “Soundbox staff” misuse it? Scammers have posed as Paytm staff before.</li></ul>
+  <p class="lead">Test it with trained actors and real shops before any real money: count how many people walk, and how many cut the call.</p></section>
+</main>
+<footer><div class="end"><span lang="hi">अकेले नहीं।</span><a class="cta" href="#demo">Try the demo</a></div>
+  <p>Prompt&amp;Pray: Rachit Kawediya, Mahavir Kacha, Mustansir Kachwala. Concept prototype. Kamla, the shop and the payment are invented. Not an official Paytm product. If this is happening to you, cut the call and dial 1930.</p>
+  <p class="src">[1] Centre’s status report to the Supreme Court, via <a href="https://www.freepressjournal.in/india/digital-arrest-fraud-over-21900-complaints-involving-647-crore-registered-in-2026-centre-tells-supreme-court">Free Press Journal</a>. These are amounts in complaints; hourly and per-complaint averages are our arithmetic, and the counter spreads the total evenly across the months. [2] RBI discussion paper, <a href="https://rbi.org.in/scripts/PublicationsView.aspx?Id=23810">Exploring safeguards in digital payments to curb frauds</a>, 9 April 2026. [3] Paytm Q2 FY27 results. [4] As reported by <a href="https://www.verdictum.in/supreme-court/digital-arrest-scams-interim-directions-rbi-1619172">Verdictum</a>.</p></footer>
+<script src="js/saakshi-core.js"></script><script src="js/saakshi.js"></script>
+</body>
+</html>
