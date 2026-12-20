@@ -11,15 +11,17 @@
 <link rel="preload" href="fonts/anek-devanagari.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/page.css">
 <link rel="stylesheet" href="css/phone.css">
+<link rel="stylesheet" href="css/switch.css">
 </head>
 <body>
 <a class="skip" href="#try">Skip to the prototype</a>
 <nav class="nav" aria-label="Main">
-  <a class="brand" href="#top">Bol &amp; Balance</a>
+  <div class="sw2" role="group" aria-label="Choose a page"><a href="index.html" aria-current="page">Bol</a><a class="s" href="saakshi.html">Saakshi</a></div>
   <span class="links"><a href="#how">How it works</a><a href="#balance">Balance</a><a href="#safety">Safety</a><a href="#pilot">Pilot</a></span>
   <a class="cta" href="#try">Try it</a>
 </nav>
 
+<nav class="rail" aria-label="Switch page"><a href="index.html" lang="hi" aria-label="Bol" aria-current="page">बोल</a><a class="s" href="saakshi.html" lang="hi" aria-label="Saakshi">साक्षी</a></nav>
 <main id="top">
 <!-- 1. The full stop after बोल is the mic. Scrolling falls into it. -->
 <section class="hero" data-scene="hero">
@@ -171,6 +173,7 @@
 </section>
 </main>
 
+<a class="onward a" href="saakshi.html"><span><small>And if the person paying is being scammed?</small><b>See Saakshi</b></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
 <footer><div class="end"><span lang="hi">बोलिए।</span><a class="cta" href="#try">Try it again</a></div>
   <p>Prompt&amp;Pray: Rachit Kawediya, Mahavir Kacha, Mustansir Kachwala. Concept prototype with invented people, balances and bills. Not an official Paytm product.</p>
   <p class="src">[1] Paytm Q2 FY27 results. [2] Paytm app redesign announcement, Nov 2025. [3] The ₹10,000 biometric limit: NPCI OC-226A, effective 7 Aug 2026. Market shares and targets are team assumptions.</p></footer>

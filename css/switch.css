@@ -1,0 +1,16 @@
+/* The Bol / Saakshi switch, shared by index.html and saakshi.html */
+.sw2{display:flex;background:rgba(255,255,255,.96);border-radius:99px;padding:4px;box-shadow:0 2px 14px rgba(0,31,82,.16)}
+.sw2 a{border-radius:99px;padding:7px 18px 5px;font-weight:700;line-height:1.5;text-decoration:none;color:var(--ink);white-space:nowrap;transition:background .2s}
+.sw2 a:hover{background:var(--mist)}.sw2 [aria-current]{background:var(--ink);color:#fff}.sw2 .s[aria-current]{background:#ffb703;color:var(--ink)}
+/* When the top bar hides, the same switch waits in the empty right margin */
+.rail{position:fixed;right:7px;top:50%;z-index:49;display:grid;gap:4px;width:54px;padding:4px;border-radius:18px;background:#fff;box-shadow:0 2px 14px rgba(0,31,82,.22);transform:translate(80px,-50%);visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s}
+.down .rail,.benched .rail{transform:translate(0,-50%);visibility:visible;transition:transform .5s var(--ease)}
+.rail a{display:grid;place-items:center;height:66px;border-radius:14px;font-size:17px;font-weight:800;line-height:1;text-decoration:none;color:var(--ink)}.rail a:hover{background:var(--mist)}.rail [aria-current]{background:var(--ink);color:#fff}.rail .s[aria-current]{background:#ffb703;color:var(--ink)}
+/* The way on, at the end of each page */
+.onward{display:flex;justify-content:space-between;align-items:center;gap:32px;padding:clamp(48px,9vh,100px) var(--gut);text-decoration:none;background:var(--ink);color:#fff}.onward.b{background:var(--sky);color:var(--ink);justify-content:flex-start}
+.onward small{display:block;font-size:20px}.onward b{display:block;font-size:clamp(40px,6.500vw,106px);font-weight:800;line-height:1.1;letter-spacing:-.025em;font-variation-settings:'wdth' 82;transition:font-variation-settings .6s var(--ease)}.onward:hover b,.onward:focus-visible b{font-variation-settings:'wdth' 104}.onward.a b{color:#ffb703}
+.onward .ic{font-size:clamp(34px,5vw,76px);transition:transform .5s var(--ease)}.onward:hover .ic{transform:translateX(14px)}.onward.b:hover .ic{transform:translateX(-14px)}
+@media(max-width:1080px){.rail{display:none}}
+@media(max-width:760px){.sw2 a{padding:7px 13px 5px;font-size:16px}.nav{gap:10px}}
+/* Browsers that support it open the next page as a growing circle */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root){animation:none}::view-transition-new(root){animation:openup .75s cubic-bezier(.16,1,.3,1)}@keyframes openup{from{clip-path:circle(0 at 50% 0)}to{clip-path:circle(150% at 50% 0)}}}
